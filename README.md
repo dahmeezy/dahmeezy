@@ -1,7 +1,7 @@
 
 # Hi, I'm Zainab 👋
 
-I'm a Mathematics graduate and aspiring Backend Developer interested in building practical software and understanding how things work behind the scenes.
+I'm a Mathematics graduate and Junior Backend Developer interested in building practical software and understanding how things work behind the scenes.
 
 ### What I'm working with
 - **Languages:** Python, Go
