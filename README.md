@@ -13,7 +13,7 @@ I'm a Mathematics graduate and Junior Backend Developer interested in building p
 
 - **[Task Flow API](https://github.com/dahmeezy/Task-Flow-API)** – A task management API built with Python, FastAPI and SQLite.
 - **[PayShare](https://github.com/dahmeezy/PayShare)** – A collaborative payment management project involving budgets, task approvals and worker payouts.
-- **[HTTP Rate Limiter](https://github.com/dahmeezy/rate-limiter-middleware)** – A simple IP-based rate limiter built with Go's standard library.
+- **[Rate Limiter Middleware](https://github.com/dahmeezy/rate-limiter-middleware)** – A simple IP-based rate limiter built with Go's standard library.
 
 ### Currently
 - Developing my Python and backend development skills.
